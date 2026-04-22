@@ -1,0 +1,26 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# Compiled files
+*.class
+
+# Packaged files
+*.jar
+*.war
+*.ear
+
+# IDE files (Spring Tool Suite / Eclipse)
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
